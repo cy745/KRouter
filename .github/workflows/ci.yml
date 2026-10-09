@@ -29,7 +29,7 @@ jobs:
           cache-read-only: false
 
       - name: Compile & run unit tests
-        run: ./gradlew :compiler:test :test-app:jvmTest -x ktlintCheck -x ktlintFormat --no-daemon
+        run: ./gradlew :plugin:test :compiler:test :test-app:jvmTest -x ktlintCheck -x ktlintFormat --no-daemon
 
       - name: Run ktlint check
         run: ./gradlew ktlintCheck --no-daemon

@@ -21,7 +21,6 @@ import org.jetbrains.kotlin.gradle.plugin.KotlinTarget
  * ```
  */
 
-/** DSL 接收器：只有一个 [ksp] 方法用于添加依赖。 */
 interface KspDependencies {
     fun ksp(dependencyNotation: Any)
 }

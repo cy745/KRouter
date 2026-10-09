@@ -35,6 +35,9 @@ dependencies {
     implementation(libs.kotlin.gradle.plugin.api)
 
     implementation(project(":core"))
+
+    testImplementation(gradleTestKit())
+    testImplementation(libs.junit)
 }
 
 gradlePlugin {
@@ -98,4 +101,9 @@ mavenPublishing {
     }
 
     if (!project.hasProperty("skipSigning")) signAllPublications()
+}
+
+// ProjectBuilder uses Gradle internals on JDK 21.
+tasks.withType<Test>().configureEach {
+    jvmArgs("--add-opens=java.base/java.lang=ALL-UNNAMED")
 }

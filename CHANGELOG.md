@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.0.9] — 2026-10-10
+
+### Bug Fixes
+- Gradle plugin traverses declared main-source dependency buckets only, excluding
+  SwiftPM lock-file metadata, test dependencies and processor/tooling classpaths.
+  This fixes StackOverflowError with Kotlin 2.4-generated SwiftPM reverse edges.
+- Shared project dependencies are configured once; transitive declarations are
+  discovered after project evaluation, preserving inject/collect and custom annotations.
+- Genuine main-source dependency cycles fail with their full project path rather
+  than overflowing the stack. Traversal is iterative, including deep project chains.
+
+### Tests
+- Add 6 ProjectBuilder regressions and 2 Gradle TestKit lifecycle tests.
+- Include plugin tests in CI alongside compiler and cross-module router tests.
+
+[0.0.9]: https://github.com/cy745/KRouter/compare/0.0.8...0.0.9
+
 ## [0.0.8] — 2026-07-01
 
 ### Features
