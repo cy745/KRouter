@@ -28,8 +28,8 @@ jobs:
         with:
           cache-read-only: false
 
-      - name: Compile & run unit tests
-        run: ./gradlew :plugin:test :compiler:test :test-app:jvmTest -x ktlintCheck -x ktlintFormat --no-daemon
+      - name: Compile Windows x64 core and run unit tests
+        run: ./gradlew :core:compileKotlinMingwX64 :plugin:test :compiler:test :test-app:jvmTest -x ktlintCheck -x ktlintFormat --no-daemon
 
       - name: Run ktlint check
         run: ./gradlew ktlintCheck --no-daemon

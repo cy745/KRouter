@@ -15,6 +15,7 @@ kotlin {
     iosSimulatorArm64()
     linuxX64()
     linuxArm64()
+    mingwX64()
     js {
         browser()
         nodejs()
@@ -32,7 +33,7 @@ kotlin {
             }
         }
 
-        val commonTest by getting {
+        val jvmTest by getting {
             dependencies {
                 implementation(libs.junit)
             }
