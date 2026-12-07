@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.0.10] — 2026-12-07
+
+- Publish a Windows x64 (`mingwX64`) variant of `core` for Kotlin/Native consumers.
+
+[0.0.10]: https://github.com/cy745/KRouter/compare/0.0.9...0.0.10
+
 ## [0.0.9] — 2026-10-10
 
 ### Bug Fixes
