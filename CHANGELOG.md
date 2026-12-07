@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.0.10] — Unreleased
+## [0.0.10] — 2026-12-07
 
 - Publish a Windows x64 (`mingwX64`) variant of `core` for Kotlin/Native consumers.
 
